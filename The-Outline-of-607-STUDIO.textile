@@ -1,0 +1,28 @@
+Subject:The Outline of 1st Talking
+Date:Nov.15.2015
+Members:KoffuXu Hepeng
+
+Content:
+1,Why we play?
+1.1,选择成本>实现成本
+1.2,需要一个组织结构来推进发展
+1.3,碎片时间的利用
+
+2,How we Organize?
+2.1,online based on github.com,including TRACE/WIKI.baiduyunpan is sharepoint.
+2.2,offline based on online,has no detail rule.
+
+3,What we have?
+3.1,TECHNOLOGY:
+Linux Device Driver/Android Framework/OpenWRT/UCOS/Zigbee/PISIP
+3.2,RESOURCE:
+Amlogic RockChip Platform/Router/
+3.3,Others:
+网络协议/数据挖掘/路由器
+
+4,What we can do?
+4.1,Multi-send Mail(K)
+4.2,Box+Router(K)
+4.3,Router(H)
+4.4,小家电控制wifi to UART gpio(H)
+
